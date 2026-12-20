@@ -1,0 +1,137 @@
+topic,id,title,venue,year
+phonons,doi:10.1038/s43588-022-00349-3,A universal graph deep learning interatomic potential for the periodic table,Nature Computational Science,2022
+phonons,doi:10.1038/s42256-023-00716-3,CHGNet as a pretrained universal neural network potential for charge-informed atomistic modelling,Nature Machine Intelligence,2023
+phonons,doi:10.1063/5.0297006,A foundation model for atomistic materials chemistry,"arXiv 2401.00096; J. Chem. Phys. 163, 184110 (2025)",2024
+phonons,arXiv:2405.04967,"MatterSim: A Deep Learning Atomistic Model Across Elements, Temperatures and Pressures",arXiv 2405.04967,2024
+phonons,doi:10.1021/acs.jctc.4c00190,Scalable Parallel Algorithm for Graph Neural Network Interatomic Potentials in Molecular Dynamics Simulations,J. Chem. Theory Comput.,2024
+phonons,arXiv:2410.22570,"Orb: A Fast, Scalable Neural Network Potential",arXiv 2410.22570,2024
+phonons,arXiv:2410.12771,Open Materials 2024 (OMat24) Inorganic Materials Dataset and Models,arXiv 2410.12771,2024
+phonons,doi:10.1038/s41524-025-01650-1,Universal machine learning interatomic potentials are ready for phonons,npj Computational Materials,2025
+battery,arXiv:2601.10938,Are Universal Potentials Ready for Alkali-Ion Battery Kinetics?,arXiv:2601.10938,2026
+battery,arXiv:2410.12771,OMat24,arXiv:2410.12771,2024
+battery,doi:10.1038/s42256-025-01055-1,Matbench Discovery,arXiv:2308.14920v3,2024
+battery,doi:10.1038/s42256-023-00716-3,CHGNet as a pretrained universal neural network potential,Nature Machine Intelligence,2023
+battery,arXiv:2504.06231,Orb-v3: atomistic simulation at scale,arXiv:2504.06231,2025
+battery,arXiv:2405.04967,MatterSim,arXiv:2405.04967,2024
+battery,arXiv:2202.02450,A universal graph deep learning interatomic potential for the periodic table,"arXiv:2202.02450v2 / Nature Computational Science 2, 718-728",2022
+battery,arXiv:2402.03789,Scalable Parallel Algorithm for Graph Neural Network Interatomic Potentials in Molecular Dynamics Simulations,arXiv:2402.03789v1,2024
+battery,arXiv:2401.00096,A foundation model for atomistic materials chemistry,arXiv:2401.00096v3,2025
+battery,doi:10.1038/s41524-025-01650-1,Universal machine learning interatomic potentials are ready for phonons,"npj Computational Materials 11, 178",2025
+battery,arXiv:2410.22570,"Orb: A Fast, Scalable Neural Network Potential",arXiv:2410.22570,2024
+stability,doi:10.1038/s42256-025-01055-1,Matbench Discovery,arXiv:2308.14920v3,2024
+stability,arXiv:2601.10938,Are Universal Potentials Ready for Alkali-Ion Battery Kinetics?,arXiv:2601.10938,2026
+stability,arXiv:2106.01829,Atomistic Line Graph Neural Network,arXiv:2106.01829,2021
+stability,arXiv:2106.11132,Rapid discovery of stable materials by coordinate-free coarse graining,arXiv:2106.11132,2022
+stability,arXiv:1710.10324,Crystal Graph Convolutional Neural Networks,arXiv:1710.10324,2018
+stability,arXiv:1812.05055,Graph networks as a universal machine learning framework for molecules and crystals,arXiv:1812.05055,2019
+stability,arXiv:2306.12059,EquiformerV2,arXiv:2306.12059,2024
+stability,arXiv:2401.00096,A foundation model for atomistic materials chemistry,arXiv:2401.00096,2024
+stability,arXiv:2508.17936,Universal Potentials Based on Graph Atomic Cluster Expansion (GRACE),arXiv:2508.17936,2025
+stability,arXiv:2410.12771,Open Materials 2024 (OMat24) Inorganic Materials Dataset and Models,,
+stability,arXiv:2410.22570,"Orb: A Fast, Scalable Neural Network Potential",,
+stability,arXiv:2402.03789,Scalable Parallel Algorithm for Graph Neural Network Interatomic Potentials in Molecular Dynamics Simulations,,
+stability,arXiv:2302.14231,CHGNet: Pretrained universal neural network potential for charge-informed atomistic modeling,,
+stability,arXiv:2202.02450,A Universal Graph Deep Learning Interatomic Potential for the Periodic Table,,
+stability,doi:10.1038/s41524-025-01650-1,Universal machine learning interatomic potentials are ready for phonons,"npj Computational Materials 11, 178",2025
+methods,arXiv:2410.12771v2,Open Materials 2024 (OMat24) Inorganic Materials Dataset and Models,,
+methods,doi:10.1103/PhysRevLett.104.136403,"Gaussian Approximation Potentials: The Accuracy of Quantum Mechanics, without the Electrons",,
+methods,doi:10.1103/PhysRevB.87.184115,On representing chemical environments,,
+methods,doi:10.1103/PhysRevX.8.041048,Machine Learning a General-Purpose Interatomic Potential for Silicon,,
+methods,arXiv:2206.07697,,,
+methods,doi:10.1038/s41467-022-29939-5,,,
+methods,arXiv:2508.09907v2,Multi-head committees enable direct uncertainty prediction for atomistic foundation models,,
+methods,doi:10.1103/PhysRevLett.98.146401,Generalized Neural-Network Representation of High-Dimensional Potential-Energy Surfaces,,
+methods,arXiv:2512.03642,,,
+methods,arXiv:2601.16195,,,
+methods,doi:10.1016/j.commatsci.2015.07.019,The AFLOW standard for high-throughput materials science calculations,,
+methods,arXiv:2504.02367v3,Reinforcement Fine-Tuning for Materials Design,,
+methods,arXiv:2403.15734v3,Space Group Informed Transformer for Crystalline Materials Generation,,
+methods,doi:10.1038/s41598-020-64397-3,Efficient Closed-loop Maximization of Carbon Nanotube Growth Rate using Bayesian Optimization,,
+methods,doi:10.1021/acscatal.0c04525,Open Catalyst 2020 (OC20) Dataset and Community Challenges,,
+methods,doi:10.1038/s43588-022-00349-3,A universal graph deep learning interatomic potential for the periodic table,,
+methods,doi:10.1021/acs.chemmater.9b01294,Graph Networks as a Universal Machine Learning Framework for Molecules and Crystals,,
+methods,doi:10.1038/s43588-020-00002-x,Learning properties of ordered and disordered materials from multi-fidelity data,,
+methods,arXiv:2408.07608v1,MatterGPT: A Generative Transformer for Multi-Property Inverse Design of Solid-State Materials,,
+methods,arXiv:2106.01829,,,
+methods,doi:10.1038/s41524-020-00440-1,The joint automated repository for various integrated simulations (JARVIS) for data-driven materials design,,
+methods,arXiv:2511.17760v1,"When Active Learning Fails, Uncalibrated Out of Distribution Uncertainty Quantification Might Be the Problem",,
+methods,doi:10.1038/s42256-023-00716-3,CHGNet as a pretrained universal neural network potential for charge-informed atomistic modelling,,
+methods,doi:10.1038/s41524-024-01500-6,,,
+methods,doi:10.1103/PhysRevB.95.094203,Machine learning based interatomic potential for amorphous carbon,,
+methods,doi:10.1103/PhysRevB.99.014104,Atomic cluster expansion for accurate and transferable interatomic potentials,,
+methods,doi:10.1038/s41524-020-00406-3,Benchmarking materials property prediction methods: the Matbench test set and Automatminer reference algorithm,,
+methods,arXiv:2510.00027,,,
+methods,arXiv:2403.11347v1,Phonon predictions with E(3)-equivariant graph neural networks,,
+methods,arXiv:2509.19180v2,Bayesian Neural Networks versus deep ensembles for uncertainty quantification in machine learning interatomic potentials,,
+methods,doi:10.1103/PhysRevE.101.043308,Microstructure synthesis using style-based generative adversarial networks,,
+methods,arXiv:2310.10732v1,MOFDiff: Coarse-grained Diffusion for Metal-Organic Framework Design,,
+methods,arXiv:2502.12147v2,Learning Smooth and Expressive Interatomic Potentials for Physical Property Prediction,,
+methods,arXiv:2506.04055v1,chemtrain-deploy: A parallel and scalable framework for machine learning potentials in million-atom MD simulations,,
+methods,arXiv:2011.14115,,,
+methods,arXiv:2204.02782v3,GemNet-OC: Developing Graph Neural Networks for Large and Diverse Molecular Simulation Datasets,,
+methods,arXiv:2207.09453v1,,,
+methods,arXiv:2511.11485v1,Data-efficient U-Net for Segmentation of Carbide Microstructures in SEM Images of Steel Alloys,,
+methods,arXiv:1704.01212v2,Neural Message Passing for Quantum Chemistry,,
+methods,doi:10.1021/jacsau.2c00235,Calibrating DFT Formation Enthalpy Calculations by Multifidelity Machine Learning,,
+methods,doi:10.1038/s41467-023-38468-8,General framework for E(3)-equivariant neural network representation of density functional theory Hamiltonian,,
+methods,arXiv:2310.04925v3,Crystal-GFN: sampling crystals with desirable properties and constraints,,
+methods,doi:10.1016/j.matt.2020.04.019,Using Deep Learning to Predict Fracture Patterns in Crystalline Solids,,
+methods,doi:10.1063/1.4812323,Commentary: The Materials Project: A materials genome approach to accelerating materials innovation,,
+methods,doi:10.1002/aidi.202500031,,,
+methods,doi:10.1038/s41524-022-00924-2,Adaptable physics-based super-resolution for electron backscatter diffraction maps,,
+methods,arXiv:2402.03992v2,,,
+methods,arXiv:2502.06485v4,WyckoffDiff -- A Generative Diffusion Model for Crystal Symmetry,,
+methods,arXiv:2410.17270v2,MOFFlow: Flow Matching for Structure Prediction of Metal-Organic Frameworks,,
+methods,arXiv:2505.17914v4,,,
+methods,doi:10.1145/3581784.3627041,Scaling the Leading Accuracy of Deep Equivariant Models to Biomolecular Simulations of Realistic Size,,
+methods,arXiv:2310.12033v1,Conformal Drug Property Prediction with Density Estimation under Covariate Shift,,
+methods,arXiv:1612.01474v3,Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles,,
+methods,doi:10.1038/s41524-023-01121-5,AdsorbML: a leap in efficiency for adsorption energy calculations using generalizable machine learning potentials,,
+methods,arXiv:2407.09674,,,
+methods,arXiv:2502.03638v3,SymmCD: Symmetry-Preserving Crystal Generation with Diffusion Models,,
+methods,doi:10.1038/s43588-022-00265-6,Deep-learning density functional theory Hamiltonian for efficient ab initio electronic-structure calculation,,
+methods,doi:10.1038/s43588-023-00424-3,Deep-learning electronic-structure calculation of magnetic superstructures,,
+methods,arXiv:2401.05638v2,MatSAM: Efficient Extraction of Microstructures of Materials via Visual Large Model,,
+methods,doi:10.1038/s43246-024-00731-w,,,
+methods,arXiv:2306.12059v3,EquiformerV2: Improved Equivariant Transformer for Scaling to Higher-Degree Representations,,
+methods,doi:10.1038/s41524-021-00559-9,Performant implementation of the atomic cluster expansion (PACE) and application to copper and silicon,,
+methods,arXiv:2506.01449,,,
+methods,arXiv:1906.05398v1,,,
+methods,arXiv:2411.06804,,,
+methods,doi:10.1002/syst.201900031,Simulating Diffusion Properties of Solid-State Electrolytes via a Neural Network Potential: Performance and Training Scheme,,
+methods,doi:10.1038/s41586-023-06735-9,Scaling deep learning for materials discovery,,
+methods,doi:10.1038/s41467-023-36329-y,Learning local equivariant representations for large-scale atomistic dynamics,,
+methods,doi:10.1021/acs.jctc.8b00959,Fast and Accurate Uncertainty Estimation in Chemical Machine Learning,,
+methods,doi:10.1038/s42256-025-01125-4,Flow matching for accelerated simulation of atomic transport in crystalline materials,,
+methods,doi:10.1038/s43588-024-00661-0,Virtual node graph neural network for full phonon prediction,,
+methods,doi:10.1021/acs.jctc.4c00190,Scalable Parallel Algorithm for Graph Neural Network Interatomic Potentials in Molecular Dynamics Simulations,,
+methods,arXiv:2302.03655v2,Reducing SO(3) Convolutions to SO(2) for Efficient Equivariant GNNs,,
+methods,arXiv:2305.19302v3,"Smooth, exact rotational symmetrization for deep learning on point clouds",,
+methods,arXiv:2408.00755v5,Thermal Conductivity Predictions with Foundation Atomistic Models,,
+methods,arXiv:2504.06231v2,Orb-v3: atomistic simulation at scale,,
+methods,doi:10.1038/s42256-025-01055-1,A framework to evaluate machine learning crystal stability predictions,,
+methods,arXiv:2302.14102,,,
+methods,doi:10.1007/s11837-013-0755-4,Materials Design and Discovery with High-Throughput Density Functional Theory: The Open Quantum Materials Database (OQMD),,
+methods,arXiv:2512.10989,,,
+methods,doi:10.1016/j.mechmat.2023.104681,,,
+methods,doi:10.1038/s41597-022-01177-w,A dataset of 175k stable and metastable materials calculated with the PBEsol and SCAN functionals,,
+methods,doi:10.1063/1.5019779,SchNet – A deep learning architecture for molecules and materials,,
+methods,doi:10.1021/acscentsci.1c00546,Evidential Deep Learning for Guided Molecular Property Prediction and Discovery,,
+methods,doi:10.1038/s41598-019-56008-7,Semantic segmentation of synchrotron tomography of multiphase Al-Si alloys using a convolutional neural network with a pixel-wise weighted loss function,,
+methods,doi:10.1038/s41586-023-06734-w,An autonomous laboratory for the accelerated synthesis of inorganic materials,,
+methods,doi:10.1021/acscatal.2c05426,The Open Catalyst 2022 (OC22) Dataset and Challenges for Oxide Electrocatalysts,,
+methods,doi:10.1016/j.cpc.2018.03.016,DeePMD-kit: A deep learning package for many-body potential energy representation and molecular dynamics,,
+methods,doi:10.1038/s41524-020-00481-6,Predicting stable crystalline compounds using chemical similarity,,
+methods,arXiv:2401.17015v2,Universal Hamiltonian learning with rotational and basis equivariance,,
+methods,arXiv:2406.18263v2,A Pre-trained Deep Potential Model for Sulfide Solid Electrolytes with Broad Coverage and High Accuracy,,
+methods,arXiv:2506.23971v2,UMA: A Family of Universal Models for Atoms,,
+methods,doi:10.1103/PhysRevLett.120.145301,Crystal Graph Convolutional Neural Networks for an Accurate and Interpretable Prediction of Material Properties,,
+methods,arXiv:2209.11807,,,
+methods,arXiv:2405.04967v2,"MatterSim: A Deep Learning Atomistic Model Across Elements, Temperatures and Pressures",,
+methods,doi:10.1063/5.0155600,DeePMD-kit v2: A software package for deep potential models,,
+methods,arXiv:2312.03687,,,
+methods,doi:10.1016/j.cpc.2020.107206,DP-GEN: A concurrent learning platform for the generation of reliable deep learning based potential energy models,,
+methods,doi:10.1038/s41524-023-01174-6,Atomistic fracture in bcc iron revealed by active learning of Gaussian approximation potential,,
+methods,doi:10.1038/s41524-023-01130-4,Transferable equivariant graph neural networks for the Hamiltonians of molecules and solids,,
+methods,arXiv:2306.01558v1,Accelerating the electronic-structure calculation of magnetic systems by equivariant neural networks,,
+methods,doi:10.1021/acscentsci.7b00492,Optimizing Chemical Reactions with Deep Reinforcement Learning,,
